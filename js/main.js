@@ -17,7 +17,17 @@ const PRODUCTS = [
     categoryLabel: 'Talbina',
     icon: '🌾',
     image: 'images/talbina_nuts.jpg',
-    description: 'A nutritious blend rooted in prophetic tradition, enriched with premium nuts.',
+    description: 'A wholesome blend of Talbina, premium nuts, seeds, and grains designed to provide complete nutrition for daily wellness.',
+    benefits: [
+      'Supports overall health and wellness',
+      'Provides sustained energy and strength',
+      'Supports brain function and concentration',
+      'Promotes heart health',
+      'Helps strengthen bones and muscles',
+      'Supports digestive health',
+      'Rich in fiber, protein, vitamins, and minerals',
+      'Suitable for daily breakfast'
+    ],
     sizes: [
       { label: '500g', price: 390 }
     ]
@@ -29,7 +39,17 @@ const PRODUCTS = [
     categoryLabel: 'Talbina',
     icon: '🌾',
     image: 'images/talbina_diabetes.jpg',
-    description: 'Specially formulated talbina to support healthy blood sugar levels naturally.',
+    description: 'A specially formulated Talbina blend containing ingredients traditionally known to support healthy blood sugar management.',
+    benefits: [
+      'Helps support healthy blood sugar levels',
+      'Supports healthy weight management',
+      'Fenugreek may support insulin function',
+      'Rich in antioxidants',
+      'Supports digestive health',
+      'Provides sustained energy',
+      'Helps reduce fatigue',
+      'Suitable for daily consumption'
+    ],
     sizes: [
       { label: '500g', price: 350 }
     ]
@@ -41,7 +61,16 @@ const PRODUCTS = [
     categoryLabel: 'Talbina',
     icon: '✨',
     image: 'images/talbina_ramadan.jpg',
-    description: 'A wholesome suhoor companion — energising, nourishing and naturally delicious.',
+    description: 'A nourishing Talbina blend specially crafted for Suhoor and Iftar to support energy and hydration during fasting.',
+    benefits: [
+      'Supports energy during fasting',
+      'Helps reduce fatigue',
+      'Supports digestive health',
+      'Rich in fiber and nutrients',
+      'Helps maintain strength and stamina',
+      'Contains natural antioxidants',
+      'Suitable for Suhoor and Iftar'
+    ],
     sizes: [
       { label: '500g', price: 400 }
     ]
@@ -55,7 +84,15 @@ const PRODUCTS = [
     categoryLabel: 'Health Mix',
     icon: '👶',
     image: 'images/baby_health_mix.jpg',
-    description: 'Pure, gentle nutrition blend formulated for babies and growing toddlers.',
+    description: 'A carefully prepared blend of grains and nutrients designed to support healthy growth and development in children.',
+    benefits: [
+      'Supports healthy growth',
+      'Provides essential nutrients',
+      'Supports brain development',
+      'Helps strengthen immunity',
+      'Easy to digest',
+      'Suitable for growing children'
+    ],
     sizes: [
       { label: '400g', price: 590 }
     ]
@@ -67,7 +104,14 @@ const PRODUCTS = [
     categoryLabel: 'Health Mix',
     icon: '💪',
     image: 'images/nutribone_mix.jpg',
-    description: 'Calcium-rich natural blend to strengthen bones and support joint health.',
+    description: 'A nutritional supplement formulated to support bone strength and overall wellness.',
+    benefits: [
+      'Supports bone health',
+      'Rich in calcium and nutrients',
+      'Supports muscle strength',
+      'Helps maintain an active lifestyle',
+      'Supports overall wellness'
+    ],
     sizes: [
       { label: '500g', price: 590 }
     ]
@@ -81,7 +125,16 @@ const PRODUCTS = [
     categoryLabel: 'Syrup',
     icon: '🍯',
     image: 'images/fig_syrup.jpg',
-    description: 'Rich, natural fig syrup — a powerful digestive and immunity booster.',
+    description: 'A delicious syrup made from quality figs, offering natural nutrition and digestive support.',
+    benefits: [
+      'Supports digestive health',
+      'Rich in dietary fiber',
+      'Helps relieve constipation naturally',
+      'Provides natural energy',
+      'Contains beneficial antioxidants',
+      'Supports overall wellness',
+      'Rich in essential minerals'
+    ],
     sizes: [
       { label: '300g', price: 330 },
       { label: '750g', price: 850 }
@@ -94,7 +147,16 @@ const PRODUCTS = [
     categoryLabel: 'Syrup',
     icon: '🍇',
     image: 'images/ajwa_syrup.jpg',
-    description: 'Premium Ajwa date syrup — celebrated for its remarkable health benefits.',
+    description: 'A premium syrup made from Ajwa dates, known for their nutritional value and natural goodness.',
+    benefits: [
+      'Provides natural energy',
+      'Rich in antioxidants',
+      'Supports heart health',
+      'Supports digestion',
+      'Helps strengthen immunity',
+      'Rich source of minerals',
+      'Helps reduce fatigue'
+    ],
     sizes: [
       { label: '300g', price: 510 },
       { label: '750g', price: 1300 }
@@ -109,7 +171,15 @@ const PRODUCTS = [
     categoryLabel: 'Vinegar',
     icon: '🍎',
     image: 'images/apple_vinegar.jpg',
-    description: 'Raw, unfiltered apple cider vinegar for gut health and daily wellness.',
+    description: 'Naturally fermented apple vinegar crafted to support digestive and metabolic wellness.',
+    benefits: [
+      'Supports digestion',
+      'Helps maintain healthy metabolism',
+      'Supports weight management',
+      'Rich in natural enzymes',
+      'Supports gut health',
+      'May help maintain healthy blood sugar levels'
+    ],
     sizes: [
       { label: '600ml', price: 350 }
     ]
@@ -121,7 +191,15 @@ const PRODUCTS = [
     categoryLabel: 'Vinegar',
     icon: '🍍',
     image: 'images/pineapple_vinegar.jpg',
-    description: 'Naturally fermented pineapple vinegar — tropical, tangy and therapeutic.',
+    description: 'A refreshing fruit vinegar made from pineapple, rich in natural enzymes and nutrients.',
+    benefits: [
+      'Supports digestive health',
+      'Contains natural antioxidants',
+      'Supports metabolism',
+      'Helps improve appetite control',
+      'Supports immune health',
+      'Refreshing and nutritious'
+    ],
     sizes: [
       { label: '600ml', price: 390 }
     ]
@@ -133,7 +211,15 @@ const PRODUCTS = [
     categoryLabel: 'Vinegar',
     icon: '🍇',
     image: 'images/grapes_vinegar.jpg',
-    description: 'Traditional grape vinegar with natural goodness preserved through slow fermentation.',
+    description: 'A naturally fermented grape vinegar rich in beneficial antioxidants and nutrients.',
+    benefits: [
+      'Rich in polyphenols and antioxidants',
+      'Supports heart health',
+      'Supports digestion',
+      'Helps reduce fatigue',
+      'Supports healthy skin',
+      'Supports overall wellness'
+    ],
     sizes: [
       { label: '600ml', price: 300 }
     ]
@@ -145,7 +231,15 @@ const PRODUCTS = [
     categoryLabel: 'Vinegar',
     icon: '🌴',
     image: 'images/dates_vinegar.jpg',
-    description: 'Naturally crafted dates vinegar — a Sunnah-inspired remedy for modern wellness.',
+    description: 'A traditional vinegar made from quality dates, known for its nutritional value and wellness benefits.',
+    benefits: [
+      'Supports digestive health',
+      'Natural source of antioxidants',
+      'Supports metabolism',
+      'Contains trace minerals',
+      'Helps reduce tiredness',
+      'Supports overall wellness'
+    ],
     sizes: [
       { label: '600ml', price: 390 }
     ]
@@ -157,7 +251,15 @@ const PRODUCTS = [
     categoryLabel: 'Vinegar',
     icon: '✨',
     image: 'images/ajwa_dates_vinegar.jpg',
-    description: 'Premium Ajwa dates vinegar — the most prized of our vinegar collection.',
+    description: 'Premium vinegar prepared from Ajwa dates, combining traditional wellness with modern nutrition.',
+    benefits: [
+      'Rich in antioxidants',
+      'Supports digestive health',
+      'Supports immunity',
+      'Provides essential minerals',
+      'Supports energy levels',
+      'Promotes overall wellness'
+    ],
     sizes: [
       { label: '600ml', price: 590 }
     ]
@@ -171,7 +273,15 @@ const PRODUCTS = [
     categoryLabel: 'Drink',
     icon: '🥤',
     image: 'images/grape_elaichi_syrup.jpg',
-    description: 'Refreshing blend of grape and cardamom — aromatic, soothing and naturally sweet.',
+    description: 'A refreshing blend of grapes and cardamom offering taste, nutrition, and natural goodness.',
+    benefits: [
+      'Provides refreshing natural energy',
+      'Rich in antioxidants',
+      'Supports digestion',
+      'Helps maintain hydration',
+      'Supports overall wellness',
+      'Pleasant natural flavor'
+    ],
     sizes: [
       { label: '600ml', price: 290 }
     ]
@@ -183,7 +293,15 @@ const PRODUCTS = [
     categoryLabel: 'Drink',
     icon: '⚡',
     image: 'images/noor_boost.jpg',
-    description: 'A natural energy and vitality booster crafted from premium botanical extracts.',
+    description: 'A nutritious health syrup formulated to support daily energy, vitality, and overall wellness.',
+    benefits: [
+      'Supports energy and stamina',
+      'Helps reduce tiredness',
+      'Supports immunity',
+      'Rich in nutrients',
+      'Promotes general wellness',
+      'Suitable for daily use'
+    ],
     sizes: [
       { label: '600ml', price: 390 }
     ]
@@ -197,7 +315,15 @@ const PRODUCTS = [
     categoryLabel: 'Natural',
     icon: '🍯',
     image: 'images/honey.jpg',
-    description: 'Pure, raw honey sourced from natural hives — nature\'s finest golden sweetener.',
+    description: 'Pure natural honey sourced for taste, nutrition, and daily wellness.',
+    benefits: [
+      'Natural source of energy',
+      'Rich in antioxidants',
+      'Supports immunity',
+      'Supports throat health',
+      'Natural sweetener alternative',
+      'Suitable for daily use'
+    ],
     sizes: [
       { label: '500g', price: 280 }
     ]
@@ -209,7 +335,16 @@ const PRODUCTS = [
     categoryLabel: 'Natural',
     icon: '💚',
     image: 'images/protinx_protein.jpg',
-    description: 'Natural plant-based protein powder to support fitness and everyday health.',
+    description: 'A nutrient-dense protein mix made from grains, nuts, and seeds to support strength and daily nutrition.',
+    benefits: [
+      'Supports muscle development',
+      'Rich in protein and fiber',
+      'Provides sustained energy',
+      'Supports immunity',
+      'Helps reduce fatigue',
+      'Supports healthy growth',
+      'Suitable for all age groups'
+    ],
     sizes: [
       { label: '250g', price: 480 }
     ]
@@ -221,7 +356,15 @@ const PRODUCTS = [
     categoryLabel: 'Natural',
     icon: '🍵',
     image: 'images/herbal_detox_tea.jpg',
-    description: 'A calming herbal tea blend to cleanse, detoxify and restore your body naturally.',
+    description: 'A carefully selected blend of herbs designed to support daily detoxification and wellness.',
+    benefits: [
+      'Supports digestion',
+      'Helps refresh the body',
+      'Supports metabolism',
+      'Rich in natural antioxidants',
+      'Promotes overall wellness',
+      'Suitable for daily consumption'
+    ],
     sizes: [
       { label: '100g', price: 290 }
     ]
@@ -232,6 +375,22 @@ const PRODUCTS = [
 /*  CART STATE                                                      */
 /* ─────────────────────────────────────────────────────────────── */
 let cart = [];
+try {
+  const savedCart = localStorage.getItem('albarakah_cart');
+  if (savedCart) {
+    cart = JSON.parse(savedCart);
+  }
+} catch (e) {
+  console.error('Error loading cart from storage', e);
+}
+
+function saveCartToStorage() {
+  try {
+    localStorage.setItem('albarakah_cart', JSON.stringify(cart));
+  } catch (e) {
+    console.error('Error saving cart to storage', e);
+  }
+}
 
 /* ─────────────────────────────────────────────────────────────── */
 /*  UTILITY                                                         */
@@ -306,10 +465,24 @@ function buildProductCard(product) {
         <span class="placeholder-label">Image Coming Soon</span>
       </div>`;
 
+  const benefitsHtml = product.benefits && product.benefits.length > 0
+    ? `<h4 class="product-benefits-title">Key Benefits:</h4>
+       <ul class="product-benefits-list">
+         ${product.benefits.map(b => `<li>${b}</li>`).join('')}
+       </ul>`
+    : '';
+
   card.innerHTML = `
     <div class="product-img-wrap">
       ${imgContent}
       <span class="product-category-tag">${product.categoryLabel}</span>
+      <button class="info-btn" aria-label="Show description">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+      </button>
+      <div class="product-desc-overlay">
+        <p class="product-desc-text">${product.description}</p>
+        ${benefitsHtml}
+      </div>
     </div>
     <div class="product-info">
       <h3 class="product-name">${product.name}</h3>
@@ -443,6 +616,31 @@ function attachCardListeners() {
       }, 200);
     });
   });
+
+  // Toggle description on card image wrap click (for mobile tap)
+  document.querySelectorAll('.product-img-wrap').forEach(wrap => {
+    wrap.addEventListener('click', function (e) {
+      const overlay = this.querySelector('.product-desc-overlay');
+      if (overlay) {
+        const isOpen = overlay.classList.contains('show-desc');
+        // Close all other description overlays first
+        document.querySelectorAll('.product-desc-overlay').forEach(o => o.classList.remove('show-desc'));
+        
+        if (!isOpen) {
+          overlay.classList.add('show-desc');
+        }
+      }
+      e.stopPropagation();
+    });
+  });
+
+  // Prevent closing when tapping description overlays
+  document.querySelectorAll('.product-desc-overlay').forEach(overlay => {
+    overlay.addEventListener('click', function (e) {
+      this.classList.remove('show-desc');
+      e.stopPropagation();
+    });
+  });
 }
 
 /* ─────────────────────────────────────────────────────────────── */
@@ -466,17 +664,20 @@ function addToCart(product, sizeLabel, price, qty) {
     });
   }
 
+  saveCartToStorage();
   updateCartUI();
   openCart();
 }
 
 function removeFromCart(key) {
   cart = cart.filter(item => item.key !== key);
+  saveCartToStorage();
   updateCartUI();
 }
 
 function clearCart() {
   cart = [];
+  saveCartToStorage();
   updateCartUI();
 }
 
@@ -499,19 +700,21 @@ function updateCartUI() {
   }
 
   const cartItemsEl = $('cart-items');
-  const cartEmpty = $('cart-empty');
   const cartFooter = $('cart-footer');
   const cartTotalEl = $('cart-total-price');
 
   if (cart.length === 0) {
-    cartItemsEl.innerHTML = '';
-    cartItemsEl.appendChild(cartEmpty);
-    cartEmpty.style.display = 'block';
+    cartItemsEl.innerHTML = `
+      <div class="cart-empty" id="cart-empty">
+        <div class="cart-empty-icon">🛒</div>
+        <p>Your cart is empty</p>
+        <p class="cart-empty-sub">Browse our products and add items to order</p>
+      </div>
+    `;
     cartFooter.style.display = 'none';
     return;
   }
 
-  cartEmpty.style.display = 'none';
   cartFooter.style.display = 'block';
   cartTotalEl.textContent = formatPrice(getCartTotal());
 
@@ -716,4 +919,9 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 document.addEventListener('DOMContentLoaded', () => {
   renderProducts(PRODUCTS);
   updateCartUI();
+
+  // Close all description overlays when clicking anywhere outside
+  document.addEventListener('click', () => {
+    document.querySelectorAll('.product-desc-overlay').forEach(o => o.classList.remove('show-desc'));
+  });
 });
